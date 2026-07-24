@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# generated run outputs
+*.best_indexes.csv
+*.cycle_balance.csv
+*.ranked.csv
+*.parse_WT_10bp.csv
+*.parse_EC_10bp.csv

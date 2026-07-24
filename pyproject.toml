@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mixed-pool-optimizer"
+version = "1.0.0"
+description = "Design balanced mixed-chemistry Illumina index pools (10x Genomics, PIPseq, Parse WT/EC) with fixed indexes and sequencing-depth ratios."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Elisa Balmas" }]
+keywords = ["illumina", "sequencing", "index-hopping", "10x-genomics", "parse-biosciences", "pipseq", "ngs"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+mixed-pool-optimize = "mixed_pool_optimizer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
